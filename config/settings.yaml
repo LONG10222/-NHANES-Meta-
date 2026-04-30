@@ -1,0 +1,23 @@
+project:
+  name: "基于无门槛公共数据与循证证据的糖尿病足风险提示及中医药辅助管理智能体"
+  short_name: "diabetic-foot-tcm-agent"
+  language: "zh-CN"
+  disclaimer: "本系统仅用于健康宣教、课程展示和科研训练，不能替代医生诊断、治疗或用药建议。"
+
+paths:
+  raw_nhanes: "data/raw/nhanes"
+  processed: "data/processed"
+  evidence: "data/evidence"
+  models: "outputs/models"
+  reports: "outputs/reports"
+  figures: "outputs/figures"
+  tables: "outputs/tables"
+
+risk_thresholds:
+  low: 0.33
+  high: 0.66
+
+model:
+  random_state: 42
+  test_size: 0.25
+  preferred_model: "random_forest"

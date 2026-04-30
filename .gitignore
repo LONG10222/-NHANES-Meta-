@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Keep directories, avoid committing large downloaded raw files by default.
+data/raw/nhanes/**/*.XPT
+data/raw/nhanes/**/*.xpt

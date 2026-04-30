@@ -1,0 +1,73 @@
+nhanes:
+  base_url: "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public"
+  default_cycles:
+    - label: "2017-2018"
+      suffix: "J"
+      public_year: "2017"
+    - label: "2005-2006"
+      suffix: "D"
+      public_year: "2005"
+    - label: "2003-2004"
+      suffix: "C"
+      public_year: "2003"
+  modules:
+    demographics:
+      file_pattern: "DEMO_{suffix}.XPT"
+      component: "Demographics"
+      required: true
+    diabetes_questionnaire:
+      file_pattern: "DIQ_{suffix}.XPT"
+      component: "Questionnaire"
+      required: true
+    medical_conditions:
+      file_pattern: "MCQ_{suffix}.XPT"
+      component: "Questionnaire"
+      required: false
+    smoking:
+      file_pattern: "SMQ_{suffix}.XPT"
+      component: "Questionnaire"
+      required: false
+    body_measures:
+      file_pattern: "BMX_{suffix}.XPT"
+      component: "Examination"
+      required: false
+    blood_pressure:
+      file_pattern: "BPX_{suffix}.XPT"
+      component: "Examination"
+      required: false
+    glycohemoglobin:
+      file_pattern: "GHB_{suffix}.XPT"
+      component: "Laboratory"
+      required: false
+    glucose:
+      file_pattern: "GLU_{suffix}.XPT"
+      component: "Laboratory"
+      required: false
+    biochemistry:
+      file_pattern: "BIOPRO_{suffix}.XPT"
+      component: "Laboratory"
+      required: false
+    hdl_cholesterol:
+      file_pattern: "HDL_{suffix}.XPT"
+      component: "Laboratory"
+      required: false
+    total_cholesterol:
+      file_pattern: "TCHOL_{suffix}.XPT"
+      component: "Laboratory"
+      required: false
+
+authority_sources:
+  - name: "CDC/NCHS NHANES"
+    url: "https://wwwn.cdc.gov/nchs/nhanes/Default.aspx"
+  - name: "IWGDF 2023 Guidelines"
+    url: "https://iwgdfguidelines.org/guidelines-2023/"
+  - name: "CDC Diabetes Foot Care"
+    url: "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html"
+  - name: "ADA Standards of Care in Diabetes"
+    url: "https://professional.diabetes.org/standards-of-care/practice-guidelines-resources"
+  - name: "PRISMA 2020"
+    url: "https://www.prisma-statement.org/prisma-2020"
+  - name: "Cochrane Handbook"
+    url: "https://training.cochrane.org/handbook"
+  - name: "Cochrane RoB 2"
+    url: "https://methods.cochrane.org/bias/resources/rob-2-revised-cochrane-risk-bias-tool-randomized-trials"

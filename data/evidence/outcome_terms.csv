@@ -1,0 +1,6 @@
+outcome_cn,outcome_en,type
+总有效率,total effective rate,binary
+创面愈合率,wound healing rate,binary/continuous
+创面面积,wound area,continuous
+愈合时间,healing time,continuous
+不良事件,adverse events,safety

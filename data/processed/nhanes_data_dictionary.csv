@@ -1,0 +1,17 @@
+variable,description,dtype,missing_count
+SEQN,Derived analysis variable,float64,0
+age,Derived analysis variable,float64,0
+sex,Derived analysis variable,float64,0
+diabetes_duration_years,Derived analysis variable,float64,468
+hba1c,Derived analysis variable,float64,126
+fasting_glucose,Derived analysis variable,float64,930
+bmi,Derived analysis variable,float64,117
+systolic_bp,Derived analysis variable,float64,153
+smoker,Derived analysis variable,float64,6
+egfr,Derived analysis variable,float64,154
+total_cholesterol,Derived analysis variable,float64,148
+hdl_cholesterol,Derived analysis variable,float64,148
+diabetes_status,Derived analysis variable,int64,0
+proxy_risk_score,Count of selected risk-factor flags.,int64,0
+diabetic_foot_proxy_high_risk,Proxy label based on risk factors; not a clinical diagnosis.,int64,0
+data_origin,Source marker; demo data is synthetic and only for software testing.,object,0
