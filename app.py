@@ -10,7 +10,7 @@ from src.evidence.evidence_extractor import load_meta_template
 from src.knowledge.knowledge_base import load_knowledge_base
 from src.models.risk_model import predict_risk_from_inputs
 from src.ui.pages import render_disclaimer_box, render_evidence_page, render_home, render_knowledge_page
-from src.ui.report_generator import generate_markdown_report
+from src.ui.report_generator import PROXY_SCORE_LABEL, PROXY_SCORE_NOTICE, generate_markdown_report
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
@@ -81,7 +81,8 @@ def render_risk_page() -> None:
     if st.button("生成风险提示", type="primary"):
         prediction = predict_risk_from_inputs(inputs, model)
         st.subheader(prediction.level)
-        st.metric("非诊断性风险概率", f"{prediction.probability:.2f}")
+        st.metric(PROXY_SCORE_LABEL, f"{prediction.probability:.2f}")
+        st.caption(PROXY_SCORE_NOTICE)
         if prediction.risk_factors:
             st.write("主要提示因素：")
             for item in prediction.risk_factors:
